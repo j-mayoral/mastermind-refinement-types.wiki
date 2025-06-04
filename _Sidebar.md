@@ -16,10 +16,6 @@
  - [CDCL(T): SMT solver algorithm](https://users.aalto.fi/~tjunttil/2020-DP-AUT/notes-smt/lazy.html)
  - [Combining theories: Nelson-Oppen](docs/nelson_oppen_techniques.pdf)
  - [AWS use case of SMTs: billion smt queries a day](https://www.amazon.science/blog/a-billion-smt-queries-a-day)
- - Convert CVC5 proofs to dot: on [CVC5 online](https://cvc5.github.io/app/#temp_9063c7e8-a8ec-4ca6-acd6-8a6286021401) you can set the options
-`(set-option :produce-proofs true)` and 
-`(set-option :proof-format-mode dot)`
-to get proofs in dot format and then visualize it as a diagraph using [this link](https://dreampuf.github.io/GraphvizOnline/?engine=dot).
 
 ### Lean integrations
  - lean-smt: [repo](https://github.com/ufmg-smite/lean-smt), [paper](https://arxiv.org/abs/2505.15796)
