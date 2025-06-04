@@ -1,7 +1,6 @@
 ## Resources
 - [Slides](https://docs.google.com/presentation/d/1z-JDtOH-OGH_ZzkeN_d0fsce80atdxIvsxuSVGF-WEI/edit?slide=id.p#slide=id.p)
-- [Repo](https://github.com/j-mayoral/mastermind-refinement-types) for more!
-
+- [Repo](https://github.com/j-mayoral/mastermind-refinement-types)
 ### Liquid Haskell
  - [Liquid Haskell main page](https://ucsd-progsys.github.io/liquidhaskell/)
  - [Refinement Types in Haskell](https://dl.acm.org/doi/10.1145/2628136.2628161)
