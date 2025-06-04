@@ -1,5 +1,5 @@
 ## Resources
-
+### Check the [Repo](https://github.com/j-mayoral/mastermind-refinement-types) for more!
 ### Presentation
 - [Slides](https://docs.google.com/presentation/d/1z-JDtOH-OGH_ZzkeN_d0fsce80atdxIvsxuSVGF-WEI/edit?slide=id.p#slide=id.p)
 
